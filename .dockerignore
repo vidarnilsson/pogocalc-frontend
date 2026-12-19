@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.env.*
+scripts
+README.md
+media/*.jpg
+Dockerfile
+docker-compose.yml

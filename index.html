@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/svg+xml" href="media/logo.svg">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png">
+<title>Pogocalc: is it a keeper?</title>
+<meta name="claude:search" content="A one-page setup guide for Pogocalc, an iPhone Shortcut that sends a Pokémon GO screenshot to your own server and returns Great League IV ranks as a notification. It has a looping demo video in a phone mockup, a short how-it-works list, a swipeable guide with phone screenshots for adding the Shortcut and binding it to Back Tap, and notes on reading the reply. Built with daisyUI in its corporate theme; also called a Pokémon GO IV checker guide.">
+<link rel="preload" href="/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="module" src="/src/main.js"></script>
+</head>
+<body>
+<div class="min-h-screen bg-base-100 text-base-content">
+
+<div id="bar" class="sticky-bar fixed inset-x-0 top-0 z-50 border-b border-base-300 bg-base-100/85 backdrop-blur" inert>
+  <div class="mx-auto flex h-14 max-w-3xl items-center justify-between px-4 lg:max-w-5xl">
+    <a href="#top" class="flex items-center gap-2 text-lg font-bold"><img src="media/logo.svg" alt="" width="28" height="28" class="size-7">Pogocalc</a>
+    <a href="https://www.icloud.com/shortcuts/8c066d72f1ff49f39fcb05c713ca2f9c" class="btn btn-primary btn-sm rounded-full px-4">Get the Shortcut</a>
+  </div>
+</div>
+
+<header id="top" class="hero-bg pt-8 pb-14 lg:pb-20">
+  <div class="mx-auto max-w-3xl px-4 lg:max-w-5xl">
+    <div class="mb-5 flex items-center gap-3 text-3xl font-bold"><img src="media/logo.svg" alt="" width="40" height="40" class="size-10">Pogocalc</div>
+    <div class="lg:grid lg:grid-cols-2 lg:items-center lg:gap-16">
+    <div>
+    <h1 class="text-4xl leading-[1.05] font-extrabold sm:text-6xl lg:text-7xl">Is it a keeper?</h1>
+    <p class="mt-3 text-base text-base-content/70 lg:mt-5 lg:max-w-md lg:text-lg">Check your Pokémon’s Great League rank straight from your game, with a double-tap on the back of your phone.</p>
+
+    <div class="reveal mt-7 flex flex-col items-start gap-3">
+      <a id="hero-cta" href="https://www.icloud.com/shortcuts/8c066d72f1ff49f39fcb05c713ca2f9c" class="btn btn-primary btn-lg rounded-full px-8">Get the Shortcut</a>
+      <p class="text-sm text-base-content/70">Free · No account · Screenshots aren’t saved</p>
+      <div class="mt-3 hidden items-center gap-4 rounded-2xl border border-base-300 bg-base-100 p-3 pr-5 lg:pointer-fine:flex">
+        <img src="media/shortcut-qr.svg" alt="QR code that opens the Pogocalc Shortcut" width="80" height="80" class="size-20">
+        <div class="text-sm"><div class="font-semibold">On a computer?</div><div class="text-base-content/70">Scan the code with your iPhone camera<br>to get the Shortcut.</div></div>
+      </div>
+    </div>
+    </div>
+
+    <div class="reveal mt-9 flex flex-col items-center lg:mt-0">
+      <div class="mockup-phone phone-lg w-[334px] max-w-full">
+        <div class="mockup-phone-display bg-black">
+          <video id="demo" class="h-full w-full object-cover pointer-events-none" src="media/demo.mp4" poster="media/demo.webp" preload="none" loop muted playsinline tabindex="-1" disablepictureinpicture disableremoteplayback></video>
+        </div>
+      </div>
+      <p class="mt-4 text-center text-sm text-base-content/70">Double-tap the back of the phone, and the ranks arrive as a notification.</p>
+    </div>
+    </div>
+  </div>
+</header>
+
+<main class="mx-auto max-w-3xl lg:max-w-5xl">
+
+  <section class="reveal px-4 pt-12">
+    <div class="grid gap-8 md:grid-cols-2 md:gap-10">
+      <div class="border-t-2 border-primary pt-4">
+        <h2 class="mb-2 text-xl font-extrabold sm:text-2xl">What is Pogocalc?</h2>
+        <p class="text-base-content/70">A quick way to check the Great League IV rank of your Pokémon, instead of looking it up on a third-party website every time. It’s free and easy to set up. No account needed.</p>
+      </div>
+      <div class="border-t-2 border-primary pt-4">
+        <h2 class="mb-2 text-xl font-extrabold sm:text-2xl">What is a Shortcut?</h2>
+        <p class="text-base-content/70">Pogocalc runs as a Shortcut, an app that is built into every iPhone. Shortcuts lets you automate everyday tasks by chaining small steps together. Here, one Shortcut takes the screenshot, sends it off and shows you the result, so there is nothing extra to install.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal max-w-3xl px-4 pt-12">
+    <h2 class="mb-5 text-2xl font-extrabold sm:text-3xl">How it works</h2>
+    <ul class="steps steps-vertical justify-items-start">
+      <li class="step min-h-20 step-primary" data-content="1">
+        <div class="justify-self-start text-left"><div class="font-bold">Trigger the Shortcut</div><div class="text-sm text-base-content/70">Run the Shortcut with Back Tap, a double-tap on the back of the phone.</div></div>
+      </li>
+      <li class="step min-h-20 step-primary" data-content="2">
+        <div class="justify-self-start text-left"><div class="font-bold">Capture the screen</div><div class="text-sm text-base-content/70">The Shortcut captures the Pokémon’s IV screen.</div></div>
+      </li>
+      <li class="step min-h-20 step-primary" data-content="3">
+        <div class="justify-self-start text-left"><div class="font-bold">Crop and read name</div><div class="text-sm text-base-content/70">The image is cropped and the Pokémon’s name is read from the bottom.</div></div>
+      </li>
+      <li class="step min-h-20 step-primary" data-content="4">
+        <div class="justify-self-start text-left"><div class="font-bold">Send IV bars to the server</div><div class="text-sm text-base-content/70">The image with the IV bars is sent to the server for calculation.</div></div>
+      </li>
+      <li class="step min-h-20 step-accent" data-content="5">
+        <div class="justify-self-start text-left"><div class="font-bold">Get the rank</div><div class="text-sm text-base-content/70">The rank, its perfect percentage, CP and level per evolution are displayed in a notification.</div></div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="setup" class="reveal max-w-3xl px-4 pt-12">
+    <h2 class="mb-3 text-2xl font-extrabold sm:text-3xl">How to set it up</h2>
+    <ul class="mb-3 flex flex-wrap gap-2" aria-label="What you need">
+      <li class="inline-flex items-center gap-1.5 rounded-full border border-base-300 bg-base-200 px-3 py-1 text-sm font-medium"><svg viewBox="0 0 16 16" class="size-3.5 text-primary" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone</li>
+      <li class="inline-flex items-center gap-1.5 rounded-full border border-base-300 bg-base-200 px-3 py-1 text-sm font-medium"><svg viewBox="0 0 16 16" class="size-3.5 text-primary" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Recent iOS</li>
+      <li class="inline-flex items-center gap-1.5 rounded-full border border-base-300 bg-base-200 px-3 py-1 text-sm font-medium"><svg viewBox="0 0 16 16" class="size-3.5 text-primary" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Back Tap: iPhone 8 or later</li>
+    </ul>
+    <p class="mb-8 text-base-content/70">These steps make the Shortcut run when you double-tap the back of the phone. You can also run it with the Action button on iPhones that have one, or from Control Center.</p>
+    <div class="relative mx-auto w-full max-w-sm">
+      <div id="cr" class="carousel carousel-center w-full" tabindex="0" aria-label="Setup steps">
+        <div class="carousel-item w-full flex-col items-center">
+          <div class="mockup-phone phone-sm w-[240px]"><div class="mockup-phone-display bg-black"><div class="relative left-1/2 aspect-[420/912] h-full -translate-x-1/2"><img class="h-full w-full object-cover" src="media/s1.webp" width="420" height="912" loading="lazy" decoding="async" alt="The Pogocalc Shortcut with an Add Shortcut button"><span class="tap tap-pill" style="--x:5.48%;--y:87.83%;--w:89.05%;--h:5.26%" aria-hidden="true"></span></div></div></div>
+          <div class="mt-4 text-center font-bold">1 · Add the Shortcut</div>
+          <div class="mt-0.5 px-2 text-center text-sm text-base-content/70">Open the shared link and tap Add Shortcut.</div>
+        </div>
+        <div class="carousel-item w-full flex-col items-center">
+          <div class="mockup-phone phone-sm w-[240px]"><div class="mockup-phone-display bg-black"><div class="relative left-1/2 aspect-[420/912] h-full -translate-x-1/2"><img class="h-full w-full object-cover" src="media/s2.webp" width="420" height="912" loading="lazy" decoding="async" alt="iPhone Settings with Accessibility"><span class="tap" style="--x:5.95%;--y:30.48%;--w:89.05%;--h:5.48%" aria-hidden="true"></span></div></div></div>
+          <div class="mt-4 text-center font-bold">2 · Open Accessibility</div>
+          <div class="mt-0.5 px-2 text-center text-sm text-base-content/70">Settings, then Accessibility.</div>
+        </div>
+        <div class="carousel-item w-full flex-col items-center">
+          <div class="mockup-phone phone-sm w-[240px]"><div class="mockup-phone-display bg-black"><div class="relative left-1/2 aspect-[420/912] h-full -translate-x-1/2"><img class="h-full w-full object-cover" src="media/s3.webp" width="420" height="912" loading="lazy" decoding="async" alt="Accessibility settings with Touch"><span class="tap" style="--x:5.95%;--y:29.17%;--w:89.05%;--h:5.48%" aria-hidden="true"></span></div></div></div>
+          <div class="mt-4 text-center font-bold">3 · Open Touch</div>
+          <div class="mt-0.5 px-2 text-center text-sm text-base-content/70">Under Physical and Motor, tap Touch.</div>
+        </div>
+        <div class="carousel-item w-full flex-col items-center">
+          <div class="mockup-phone phone-sm w-[240px]"><div class="mockup-phone-display bg-black"><div class="relative left-1/2 aspect-[420/912] h-full -translate-x-1/2"><img class="h-full w-full object-cover" src="media/s4.webp" width="420" height="912" loading="lazy" decoding="async" alt="Touch settings with Back Tap"><span class="tap" style="--x:5.00%;--y:71.82%;--w:90.00%;--h:5.48%" aria-hidden="true"></span></div></div></div>
+          <div class="mt-4 text-center font-bold">4 · Open Back Tap</div>
+          <div class="mt-0.5 px-2 text-center text-sm text-base-content/70">Scroll down and tap Back Tap.</div>
+        </div>
+        <div class="carousel-item w-full flex-col items-center">
+          <div class="mockup-phone phone-sm w-[240px]"><div class="mockup-phone-display bg-black"><div class="relative left-1/2 aspect-[420/912] h-full -translate-x-1/2"><img class="h-full w-full object-cover" src="media/s5.webp" width="420" height="912" loading="lazy" decoding="async" alt="Back Tap with Double Tap set to Pogocalc"><span class="tap" style="--x:5.00%;--y:14.04%;--w:90.00%;--h:5.48%" aria-hidden="true"></span></div></div></div>
+          <div class="mt-4 text-center font-bold">5 · Pick Pogocalc</div>
+          <div class="mt-0.5 px-2 text-center text-sm text-base-content/70">Tap Double Tap and pick Pogocalc.</div>
+        </div>
+      </div>
+      <button id="prev" type="button" class="btn btn-circle absolute left-0 top-[190px]" aria-label="Previous step">‹</button>
+      <button id="next" type="button" class="btn btn-circle absolute right-0 top-[190px]" aria-label="Next step">›</button>
+      <div id="dots" class="mt-4 flex justify-center gap-2"></div>
+      <p id="count" class="mt-3 text-center text-sm text-base-content/70 tabular-nums" aria-live="polite">1 / 5</p>
+    </div>
+    <div class="mt-10 flex flex-col items-center gap-3 text-center">
+      <a href="https://www.icloud.com/shortcuts/8c066d72f1ff49f39fcb05c713ca2f9c" class="btn btn-primary btn-lg rounded-full px-8">Get the Shortcut</a>
+      <p class="text-sm text-base-content/70">Free · No account · Screenshots aren’t saved</p>
+    </div>
+  </section>
+
+  <section id="reply" class="reveal max-w-3xl px-4 pt-12">
+    <h2 class="mb-6 text-2xl font-extrabold sm:text-3xl">Reading the reply</h2>
+    <div class="flex justify-center">
+      <div class="reply-crop w-[334px] max-w-full">
+      <div class="mockup-phone phone-lg w-full">
+        <div class="mockup-phone-display bg-black">
+          <img class="h-full w-full object-cover" src="media/reply.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A Pogocalc reply on an iPhone listing Charmeleon and Charizard with their IVs, ranks, percentages, CP and levels">
+        </div>
+      </div>
+      </div>
+    </div>
+    <div class="mt-8 space-y-3 text-sm text-base-content/70">
+      <p>The first lines are the ranks for the relevant Pokémon, with a colored dot for how good each rank is. Here both are <span class="mx-0.5 inline-block size-3 rounded-full bg-yellow-400 align-baseline"></span>, meaning rank 500 or better.</p>
+      <ul class="flex flex-col items-start gap-2 py-1 text-sm font-medium text-base-content" aria-label="What the colors mean">
+        <li class="flex items-center gap-2"><span class="size-3 rounded-full bg-green-500"></span>Rank 100 or better</li>
+        <li class="flex items-center gap-2"><span class="size-3 rounded-full bg-yellow-400"></span>Rank 500 or better</li>
+        <li class="flex items-center gap-2"><span class="size-3 rounded-full bg-red-500"></span>Everything else</li>
+      </ul>
+      <p>Below that, each Pokémon gets its own block:</p>
+    </div>
+    <ul class="list mt-3 rounded-box border border-base-300 bg-base-200 text-sm">
+      <li class="list-row"><div><b>Charmeleon (2/15/14):</b> the Pokémon and the IVs read from your screenshot (Attack / Defense / Stamina). The same IVs are used for its evolution, Charizard.</div></li>
+      <li class="list-row"><div><b>#143:</b> its rank among all 4096 IV combinations in Great League. #1 is the best.</div></li>
+      <li class="list-row"><div><b>98.221%:</b> how close it is to the best possible. Rank #1 would be 100%.</div></li>
+      <li class="list-row"><div><b>CP 1491 · Level 38.5:</b> its CP at the highest level it can reach while staying under the 1500 cap.</div></li>
+    </ul>
+  </section>
+
+  <section id="faq" class="reveal max-w-3xl px-4 pt-12 pb-16">
+    <h2 class="mb-5 text-2xl font-extrabold sm:text-3xl">Good to know</h2>
+    <div class="flex flex-col gap-2">
+      <details class="collapse collapse-arrow border border-base-300 bg-base-200">
+        <summary class="collapse-title font-semibold">I don’t see the reply</summary>
+        <div class="collapse-content space-y-3 text-sm text-base-content/70">
+          <p>The reply is sent to your phone as soon as it’s ready, but iPhone can hide it while a Focus is on. Game Mode, which starts when you play, is a common cause. Look in the Notification Center first, because your reply should be there.</p>
+          <p>To see it right away, allow Shortcuts in your Gaming Focus (Settings, then Focus, then Gaming), or turn Game Mode off in the Game Overlay. Also check that notifications are on for Shortcuts under Settings, then Notifications.</p>
+        </div>
+      </details>
+      <details class="collapse collapse-arrow border border-base-300 bg-base-200">
+        <summary class="collapse-title font-semibold">How regional Pokémon work</summary>
+        <div class="collapse-content space-y-3 text-sm text-base-content/70">
+          <p>Some Pokémon have regional forms, such as Galarian Meowth. Pogocalc works from the Pokémon’s name, so it can’t tell which form you have, and the list shows what every form can evolve into.</p>
+          <p>For example, a Meowth evolves into Persian, or into Perrserker if it’s a Galarian Meowth, so both are listed. Ignore the one that doesn’t apply to your Pokémon.</p>
+        </div>
+      </details>
+      <details class="collapse collapse-arrow border border-base-300 bg-base-200">
+        <summary class="collapse-title font-semibold">Are screenshots saved?</summary>
+        <div class="collapse-content text-sm text-base-content/70">No, the image itself is not stored. The server keeps a log entry for each upload, and IP addresses in it are removed after 30 days.</div>
+      </details>
+      <details class="collapse collapse-arrow border border-base-300 bg-base-200">
+        <summary class="collapse-title font-semibold">What data do we store?</summary>
+        <div class="collapse-content space-y-3 text-sm text-base-content/70">
+          <p>For each upload we store: the time, the Pokémon’s name and IVs, the ranks we sent back, your country (taken from your IP address, which we don’t store beyond the period below), your anonymous ID, the Shortcut version, your phone and iOS version, and some technical details such as the image size, the reply time and any error.</p>
+          <p>IP addresses are kept for 30 days, only so abuse (such as someone flooding the server) can be investigated, and are then deleted automatically.</p>
+          <p>We never save the screenshot itself, and we don’t know your name, Apple ID or Pokémon GO account.</p>
+        </div>
+      </details>
+      <details class="collapse collapse-arrow border border-base-300 bg-base-200">
+        <summary class="collapse-title font-semibold">Why the unique ID?</summary>
+        <div class="collapse-content space-y-3 text-sm text-base-content/70">
+          <p>The first time you run the Shortcut, the server creates a random ID for you. It’s saved on your phone at Shortcuts/unique_id.txt in the Files app. The ID is used to:</p>
+          <ol class="list-decimal space-y-1 pl-5">
+            <li>Count how many people use the app.</li>
+            <li>Limit abuse, such as someone flooding the server with requests.</li>
+          </ol>
+          <p>The ID is anonymous. It isn’t linked to your name, your Apple ID or your Pokémon GO account.</p>
+          <p>The ID is sent with each upload and only IDs created by the server work. If the file is edited or replaced with a made-up ID, the Shortcut stops working and asks you to delete the file. You can delete it at any time. But the next time you run the Shortcut, it creates a new ID, which counts as a new user.</p>
+        </div>
+      </details>
+      <details class="collapse collapse-arrow border border-base-300 bg-base-200">
+        <summary class="collapse-title font-semibold">Pokémon IVs in PvP</summary>
+        <div class="collapse-content space-y-3 text-sm text-base-content/70">
+          <p>Great League caps a Pokémon at 1500 CP. CP grows with Attack about twice as fast as with Defense or Stamina. A Pokémon with high Attack therefore reaches 1500 CP at a lower level, and stops leveling up sooner. Its Defense and Stamina stay lower as a result.</p>
+          <p>A Pokémon with low Attack can be powered up further before it hits the cap. It ends up with more Defense and Stamina, which usually makes it better in battle.</p>
+          <p>The rank compares stat product: Attack × Defense × Stamina, measured at the highest level that stays under 1500 CP. The IV combination with the highest stat product is rank #1. That is often 0/15/15 or close to it, but not always, which is why the ranks are worth checking for each Pokémon.</p>
+        </div>
+      </details>
+      <details class="collapse collapse-arrow border border-base-300 bg-base-200">
+        <summary class="collapse-title font-semibold">What does “Busy right now” mean?</summary>
+        <div class="collapse-content space-y-3 text-sm text-base-content/70">
+          <p>Many people are sending screenshots at the same moment, and the server can’t take yours yet. Nothing is wrong with your screenshot or the Shortcut. Wait a few seconds and run it again.</p>
+        </div>
+      </details>
+      <details class="collapse collapse-arrow border border-base-300 bg-base-200">
+        <summary class="collapse-title font-semibold">Does it work on Android?</summary>
+        <div class="collapse-content space-y-3 text-sm text-base-content/70">
+          <p>Not at the moment. The setup is built on Apple’s Shortcuts app, which only exists on iPhone and iPad. It takes the screenshot, reads the Pokémon’s name from it, sends both to the server, and shows the reply as a notification. Android has no equivalent built in, so there’s no ready-made setup for it.</p>
+          <p>If you’re technical, the server itself doesn’t care what phone you use. Any app that can send the screenshot and the required headers (Pokemon and UUID) to the server can get a reply, for example an automation app such as Tasker. It would also need to read the Pokémon’s name from the screenshot. We don’t support or test this, so it’s at your own risk. Android support may come later.</p>
+          <p>Have an idea or want Android support? Let us know on <a class="link link-primary" href="https://discord.gg/j4hGCyx2r6" target="_blank" rel="noopener">Discord</a>.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="flex flex-col items-center gap-4 bg-base-300 px-6 py-10 dark:bg-base-200 text-center text-sm text-base-content/70">
+  <nav><a class="link link-primary font-semibold" href="https://discord.gg/j4hGCyx2r6" target="_blank" rel="noopener">Questions or ideas? Join the Discord</a></nav>
+  <aside class="max-w-xl"><p>Pogocalc is an unofficial fan-made tool, not affiliated with or endorsed by the makers or publishers of Pokémon GO. Pokémon and Pokémon GO are trademarks of their respective owners.</p></aside>
+</footer>
+
+</div>
+
+</body>
+</html>
