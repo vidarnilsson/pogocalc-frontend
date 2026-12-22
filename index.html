@@ -7,11 +7,12 @@
 <link rel="icon" type="image/svg+xml" href="media/logo.svg">
 <link rel="apple-touch-icon" href="media/apple-touch-icon.png">
 <title>Pogocalc: is it a keeper?</title>
-<meta name="claude:search" content="A one-page setup guide for Pogocalc, an iPhone Shortcut that sends a Pokémon GO screenshot to your own server and returns Great League IV ranks as a notification. It has a looping demo video in a phone mockup, a short how-it-works list, a swipeable guide with phone screenshots for adding the Shortcut and binding it to Back Tap, and notes on reading the reply. Built with daisyUI in its corporate theme; also called a Pokémon GO IV checker guide.">
+<meta name="claude:search" content="A one-page setup guide for Pogocalc, an iPhone Shortcut that sends a Pokémon GO screenshot to your own server and returns Great, Ultra and Master League IV ranks as a notification. It has a looping demo video in a phone mockup, a short how-it-works list, a swipeable guide with phone screenshots for adding the Shortcut and binding it to Back Tap, and notes on reading the reply. Built with daisyUI in its corporate theme; also called a Pokémon GO IV checker guide.">
 <link rel="preload" href="/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="module" src="/src/main.js"></script>
 </head>
 <body>
+<svg width="0" height="0" class="absolute" aria-hidden="true"><symbol id="icon-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></symbol></svg>
 <div class="min-h-screen bg-base-100 text-base-content">
 
 <div id="bar" class="sticky-bar fixed inset-x-0 top-0 z-50 border-b border-base-300 bg-base-100/85 backdrop-blur" inert>
@@ -27,14 +28,18 @@
     <div class="lg:grid lg:grid-cols-2 lg:items-center lg:gap-16">
     <div>
     <h1 class="text-4xl leading-[1.05] font-extrabold sm:text-6xl lg:text-7xl">Is it a keeper?</h1>
-    <p class="mt-3 text-base text-base-content/70 lg:mt-5 lg:max-w-md lg:text-lg">Check your Pokémon’s Great League rank straight from your game, with a double-tap on the back of your phone.</p>
+    <p class="mt-3 text-base text-base-content/70 lg:mt-5 lg:max-w-md lg:text-lg">Check your Pokémon’s Great, Ultra and Master League ranks straight from your game, with a double-tap on the back of your phone.</p>
 
     <div class="reveal mt-7 flex flex-col items-start gap-3">
       <a id="hero-cta" href="https://www.icloud.com/shortcuts/8c066d72f1ff49f39fcb05c713ca2f9c" class="btn btn-primary btn-lg rounded-full px-8">Get the Shortcut</a>
-      <p class="text-sm text-base-content/70">Free · No account · Screenshots aren’t saved</p>
+      <p class="text-sm text-base-content/70">Free · No account</p>
       <div class="mt-3 hidden items-center gap-4 rounded-2xl border border-base-300 bg-base-100 p-3 pr-5 lg:pointer-fine:flex">
         <img src="media/shortcut-qr.svg" alt="QR code that opens the Pogocalc Shortcut" width="80" height="80" class="size-20">
         <div class="text-sm"><div class="font-semibold">On a computer?</div><div class="text-base-content/70">Scan the code with your iPhone camera<br>to get the Shortcut.</div></div>
+      </div>
+      <div class="mt-4 flex flex-col items-start gap-3">
+        <p>Questions or ideas? Join the forum</p>
+        <a href="https://discord.gg/j4hGCyx2r6" target="_blank" rel="noopener" class="btn rounded-full border-0 bg-[#5865F2] px-6 text-white hover:bg-[#4752c4]"><svg class="size-6" fill="currentColor" aria-hidden="true"><use href="#icon-discord"/></svg>Discord</a>
       </div>
     </div>
     </div>
@@ -57,7 +62,7 @@
     <div class="grid gap-8 md:grid-cols-2 md:gap-10">
       <div class="border-t-2 border-primary pt-4">
         <h2 class="mb-2 text-xl font-extrabold sm:text-2xl">What is Pogocalc?</h2>
-        <p class="text-base-content/70">A quick way to check the Great League IV rank of your Pokémon, instead of looking it up on a third-party website every time. It’s free and easy to set up. No account needed.</p>
+        <p class="text-base-content/70">A quick way to check the IV rank of your Pokémon in Great, Ultra and Master League, instead of looking it up on a third-party website every time. It’s free and easy to set up. No account needed.</p>
       </div>
       <div class="border-t-2 border-primary pt-4">
         <h2 class="mb-2 text-xl font-extrabold sm:text-2xl">What is a Shortcut?</h2>
@@ -66,7 +71,7 @@
     </div>
   </section>
 
-  <section class="reveal max-w-3xl px-4 pt-12">
+  <section class="reveal mx-auto max-w-3xl px-4 pt-12">
     <h2 class="mb-5 text-2xl font-extrabold sm:text-3xl">How it works</h2>
     <ul class="steps steps-vertical justify-items-start">
       <li class="step min-h-20 step-primary" data-content="1">
@@ -82,12 +87,12 @@
         <div class="justify-self-start text-left"><div class="font-bold">Send IV bars to the server</div><div class="text-sm text-base-content/70">The image with the IV bars is sent to the server for calculation.</div></div>
       </li>
       <li class="step min-h-20 step-accent" data-content="5">
-        <div class="justify-self-start text-left"><div class="font-bold">Get the rank</div><div class="text-sm text-base-content/70">The rank, its perfect percentage, CP and level per evolution are displayed in a notification.</div></div>
+        <div class="justify-self-start text-left"><div class="font-bold">Get the rank</div><div class="text-sm text-base-content/70">The ranks for Great, Ultra and Master League, with the percentage, CP, level and XL candy for each evolution, are displayed in a notification.</div></div>
       </li>
     </ul>
   </section>
 
-  <section id="setup" class="reveal max-w-3xl px-4 pt-12">
+  <section id="setup" class="reveal mx-auto max-w-3xl px-4 pt-12">
     <h2 class="mb-3 text-2xl font-extrabold sm:text-3xl">How to set it up</h2>
     <ul class="mb-3 flex flex-wrap gap-2" aria-label="What you need">
       <li class="inline-flex items-center gap-1.5 rounded-full border border-base-300 bg-base-200 px-3 py-1 text-sm font-medium"><svg viewBox="0 0 16 16" class="size-3.5 text-primary" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>iPhone</li>
@@ -130,39 +135,42 @@
     </div>
     <div class="mt-10 flex flex-col items-center gap-3 text-center">
       <a href="https://www.icloud.com/shortcuts/8c066d72f1ff49f39fcb05c713ca2f9c" class="btn btn-primary btn-lg rounded-full px-8">Get the Shortcut</a>
-      <p class="text-sm text-base-content/70">Free · No account · Screenshots aren’t saved</p>
+      <p class="text-sm text-base-content/70">Free · No account</p>
     </div>
   </section>
 
-  <section id="reply" class="reveal max-w-3xl px-4 pt-12">
+  <section id="reply" class="reveal mx-auto max-w-3xl px-4 pt-12">
     <h2 class="mb-6 text-2xl font-extrabold sm:text-3xl">Reading the reply</h2>
     <div class="flex justify-center">
       <div class="reply-crop w-[334px] max-w-full">
       <div class="mockup-phone phone-lg w-full">
         <div class="mockup-phone-display bg-black">
-          <img class="h-full w-full object-cover" src="media/reply.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A Pogocalc reply on an iPhone listing Charmeleon and Charizard with their IVs, ranks, percentages, CP and levels">
+          <img class="h-full w-full object-cover" src="media/reply.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A Pogocalc reply on an iPhone showing the Great League section with Charmeleon ranked #143 and Charizard ranked #228, each with its IVs, percentage, CP and level">
         </div>
       </div>
       </div>
     </div>
     <div class="mt-8 space-y-3 text-sm text-base-content/70">
-      <p>The first lines are the ranks for the relevant Pokémon, with a colored dot for how good each rank is. Here both are <span class="mx-0.5 inline-block size-3 rounded-full bg-yellow-400 align-baseline"></span>, meaning rank 500 or better.</p>
+      <p>The reply is a small page with one section for each league: <b class="text-base-content">Great (1500 CP)</b>, <b class="text-base-content">Ultra (2500 CP)</b> and <b class="text-base-content">Master (no limit)</b>. Scroll down to see them all. A league only lists the Pokémon that are strong enough for it, and that includes evolutions, so a Charmeleon also shows its evolution, Charizard. If nothing fits, the section says “No relevant Pokémon for this league”.</p>
+      <p>Each Pokémon is one row. The colored bar on the left shows how good its rank is:</p>
       <ul class="flex flex-col items-start gap-2 py-1 text-sm font-medium text-base-content" aria-label="What the colors mean">
         <li class="flex items-center gap-2"><span class="size-3 rounded-full bg-green-500"></span>Rank 100 or better</li>
-        <li class="flex items-center gap-2"><span class="size-3 rounded-full bg-yellow-400"></span>Rank 500 or better</li>
+        <li class="flex items-center gap-2"><span class="size-3 rounded-full bg-yellow-400"></span>Rank 1000 or better</li>
         <li class="flex items-center gap-2"><span class="size-3 rounded-full bg-red-500"></span>Everything else</li>
       </ul>
-      <p>Below that, each Pokémon gets its own block:</p>
+      <p>Here both Pokémon are <span class="mx-0.5 inline-block size-3 rounded-full bg-yellow-400 align-baseline"></span> yellow. This is what is in a row:</p>
     </div>
     <ul class="list mt-3 rounded-box border border-base-300 bg-base-200 text-sm">
-      <li class="list-row"><div><b>Charmeleon (2/15/14):</b> the Pokémon and the IVs read from your screenshot (Attack / Defense / Stamina). The same IVs are used for its evolution, Charizard.</div></li>
-      <li class="list-row"><div><b>#143:</b> its rank among all 4096 IV combinations in Great League. #1 is the best.</div></li>
-      <li class="list-row"><div><b>98.221%:</b> how close it is to the best possible. Rank #1 would be 100%.</div></li>
-      <li class="list-row"><div><b>CP 1491 · Level 38.5:</b> its CP at the highest level it can reach while staying under the 1500 cap.</div></li>
+      <li class="list-row"><div><b>#143:</b> its rank among all 4096 IV combinations in that league. #1 is the best.</div></li>
+      <li class="list-row"><div><b>Charmeleon:</b> the Pokémon. Its evolutions are listed as their own rows, using the same IVs.</div></li>
+      <li class="list-row"><div><b>2/15/14 · 98.221%:</b> the IVs read from your screenshot (Attack / Defense / Stamina), and how close it is to the best possible. Rank #1 is 100%.</div></li>
+      <li class="list-row"><div><b>CP 1491 · Lv 38.5:</b> its CP and level at the highest level it can reach while staying under the league’s CP cap. In Master League there is no cap, so this is level 51.</div></li>
+      <li class="list-row"><div><b>XL 30 · 🔥 36:</b> shown when that level is above 40. It is the XL candy needed to power it up from level 40 to that level: first for a regular Pokémon, then for a shadow Pokémon, which costs more. We don’t know which one you have, so we show both.</div></li>
+      <li class="list-row"><div><b>›:</b> tap the arrow to open that Pokémon on PvPoke, with its full ranking for the league.</div></li>
     </ul>
   </section>
 
-  <section id="faq" class="reveal max-w-3xl px-4 pt-12 pb-16">
+  <section id="faq" class="reveal mx-auto max-w-3xl px-4 pt-12 pb-16">
     <h2 class="mb-5 text-2xl font-extrabold sm:text-3xl">Good to know</h2>
     <div class="flex flex-col gap-2">
       <details class="collapse collapse-arrow border border-base-300 bg-base-200">
@@ -206,15 +214,22 @@
       <details class="collapse collapse-arrow border border-base-300 bg-base-200">
         <summary class="collapse-title font-semibold">Pokémon IVs in PvP</summary>
         <div class="collapse-content space-y-3 text-sm text-base-content/70">
-          <p>Great League caps a Pokémon at 1500 CP. CP grows with Attack about twice as fast as with Defense or Stamina. A Pokémon with high Attack therefore reaches 1500 CP at a lower level, and stops leveling up sooner. Its Defense and Stamina stay lower as a result.</p>
-          <p>A Pokémon with low Attack can be powered up further before it hits the cap. It ends up with more Defense and Stamina, which usually makes it better in battle.</p>
-          <p>The rank compares stat product: Attack × Defense × Stamina, measured at the highest level that stays under 1500 CP. The IV combination with the highest stat product is rank #1. That is often 0/15/15 or close to it, but not always, which is why the ranks are worth checking for each Pokémon.</p>
+          <p>Great League caps a Pokémon at 1500 CP, and Ultra League at 2500 CP. Master League has no cap. CP grows with Attack about twice as fast as with Defense or Stamina. In a capped league, a Pokémon with high Attack therefore reaches the cap at a lower level, and stops leveling up sooner. Its Defense and Stamina stay lower as a result.</p>
+          <p>A Pokémon with low Attack can be powered up further before it hits the cap. It ends up with more Defense and Stamina, which usually makes it better in battle. In Master League every Pokémon is powered up to level 51, so the best IVs are simply 15/15/15.</p>
+          <p>The rank compares stat product: Attack × Defense × Stamina, measured at the highest level that stays under the league’s CP cap. The IV combination with the highest stat product is rank #1. In Great and Ultra League that is often 0/15/15 or close to it, but not always, which is why the ranks are worth checking for each Pokémon.</p>
         </div>
       </details>
       <details class="collapse collapse-arrow border border-base-300 bg-base-200">
         <summary class="collapse-title font-semibold">What does “Busy right now” mean?</summary>
         <div class="collapse-content space-y-3 text-sm text-base-content/70">
           <p>Many people are sending screenshots at the same moment, and the server can’t take yours yet. Nothing is wrong with your screenshot or the Shortcut. Wait a few seconds and run it again.</p>
+        </div>
+      </details>
+      <details class="collapse collapse-arrow border border-base-300 bg-base-200">
+        <summary class="collapse-title font-semibold">What does “You’re sending screenshots too fast” mean?</summary>
+        <div class="collapse-content space-y-3 text-sm text-base-content/70">
+          <p>To keep the server fair for everyone, one Shortcut can send up to 30 screenshots a minute. If you go over that, you’ll see this message instead of a reply. Wait a minute and run it again.</p>
+          <p>It can also appear if many people share the same network, for example on a busy mobile connection or a public Wi-Fi. If you see it when you haven’t been sending many, let us know on <a class="link link-primary" href="https://discord.gg/j4hGCyx2r6" target="_blank" rel="noopener">Discord</a>.</p>
         </div>
       </details>
       <details class="collapse collapse-arrow border border-base-300 bg-base-200">
@@ -225,13 +240,24 @@
           <p>Have an idea or want Android support? Let us know on <a class="link link-primary" href="https://discord.gg/j4hGCyx2r6" target="_blank" rel="noopener">Discord</a>.</p>
         </div>
       </details>
+      <details class="collapse collapse-arrow border border-base-300 bg-base-200">
+        <summary class="collapse-title font-semibold">Languages supported</summary>
+        <div class="collapse-content space-y-3 text-sm text-base-content/70">
+          <p>English only, for now. The server knows Pokémon by their English names, so Pokémon GO needs to be set to English for the Shortcut to work. In another language the name from your screenshot won’t be recognized, and you’ll get “This Pokémon is not supported yet.”</p>
+          <p>The reply is also in English. Want your language added? Let us know on <a class="link link-primary" href="https://discord.gg/j4hGCyx2r6" target="_blank" rel="noopener">Discord</a>.</p>
+        </div>
+      </details>
     </div>
+  </section>
+
+  <section id="community" class="reveal mx-auto max-w-3xl px-4 pb-16 text-center">
+    <p class="mb-4 text-lg font-semibold">Questions or ideas? Join the forum</p>
+    <a href="https://discord.gg/j4hGCyx2r6" target="_blank" rel="noopener" class="btn btn-lg rounded-full border-0 bg-[#5865F2] px-8 text-white hover:bg-[#4752c4]"><svg class="size-6" fill="currentColor" aria-hidden="true"><use href="#icon-discord"/></svg>Discord</a>
   </section>
 
 </main>
 
 <footer class="flex flex-col items-center gap-4 bg-base-300 px-6 py-10 dark:bg-base-200 text-center text-sm text-base-content/70">
-  <nav><a class="link link-primary font-semibold" href="https://discord.gg/j4hGCyx2r6" target="_blank" rel="noopener">Questions or ideas? Join the Discord</a></nav>
   <aside class="max-w-xl"><p>Pogocalc is an unofficial fan-made tool, not affiliated with or endorsed by the makers or publishers of Pokémon GO. Pokémon and Pokémon GO are trademarks of their respective owners.</p></aside>
 </footer>
 

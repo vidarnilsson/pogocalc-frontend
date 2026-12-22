@@ -78,9 +78,11 @@ a script, font or image from another site, allow that host there.
   build. To update an image, replace the `.jpg` and make a new WebP from it, e.g.
   `ffmpeg -i media/s1.jpg -c:v libwebp -quality 82 media/s1.webp`.
 - `media/demo.mp4` is the screen recording made with H.264, 30 fps, no audio. The
-  bottom 244 px are blurred because the game's info box there shows where the
-  Pokémon was caught:
-  `ffmpeg -i in.mov -an -filter_complex "[0:v]fps=30,split[a][b];[b]crop=720:244:0:1320,gblur=sigma=22:steps=3[bl];[a][bl]overlay=0:1320,format=yuv420p" -c:v libx264 -preset veryslow -crf 30 -movflags +faststart media/demo.mp4`.
+  bottom of the screen is blurred because the game's info box there shows where the
+  Pokémon was caught. The blur is full strength from y=1400 down and fades out over the 50 px above it
+  (a smoothstep alpha ramp), so there is no hard edge. The fade starts just under the
+  IV bars card (which ends at about y=1344 in the longest clip) and must not reach it:
+  `ffmpeg -i in.mov -t 31.15 -an -filter_complex "[0:v]fps=30,split[a][b];[b]crop=720:214:0:1350,gblur=sigma=22:steps=3,format=yuva420p,geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='255*pow(clip(Y/50,0,1),2)*(3-2*clip(Y/50,0,1))'[bl];[a][bl]overlay=0:1350,format=yuv420p" -c:v libx264 -preset veryslow -crf 30 -movflags +faststart media/demo.mp4`.
   VP9/AV1 (WebM) came out larger at the same quality, so there is no WebM. The
   poster `demo.webp` is the video's first frame:
   `ffmpeg -i media/demo.mp4 -frames:v 1 -c:v libwebp -quality 82 media/demo.webp`.
