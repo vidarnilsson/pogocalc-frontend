@@ -29,6 +29,16 @@ the images and video with a hash in their names so browsers can cache them. Uplo
 the contents of `dist/` to any static host, for example Cloudflare Pages, with
 `index.html` at the top. `npm run preview` serves `dist/` locally to check it.
 
+## Image and Kubernetes
+
+Pushes to `main` publish `ghcr.io/vidarnilsson/pogocalc-frontend` tagged
+`sha-<commit>` and `latest`. The workflow then commits the `sha-` tag to
+`chart/values.yaml` in
+[pogocalc-deploy](https://github.com/vidarnilsson/pogocalc-deploy), so Argo CD
+deploys it once `frontend.enabled` is on there. It needs the secret
+`DEPLOY_REPO_KEY`, a deploy key with write access to that repo. To roll back,
+revert that commit there.
+
 ## Docker and Cloudflare Tunnel
 
     cp .env.example .env     # then put the tunnel token in .env
