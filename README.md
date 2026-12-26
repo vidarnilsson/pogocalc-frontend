@@ -8,6 +8,7 @@ It is plain HTML and a little JavaScript, with no framework.
     src/style.css  Tailwind, the daisyUI theme and the page's own CSS
     src/main.js    the swipeable guide
     media/         screenshots, the reply image and the demo video
+    public/        files served as they are: robots.txt, sitemap.xml, og.png
 
 Needs Node and npm. Install once:
 
@@ -82,6 +83,14 @@ Cloudflare Web Analytics (`static.cloudflareinsights.com` for the script,
 - `media/logo.svg` is the logo (the wordmark icon and the browser tab icon).
   `media/apple-touch-icon.png` is the same logo as a 180 px square without rounded
   corners, for the iPhone home screen; make a new one if the logo changes.
+- For search engines and link previews, `index.html` has the title, the
+  description, the canonical URL, the Open Graph tags and the site name as
+  JSON-LD. They, `public/robots.txt` and `public/sitemap.xml` name
+  `https://pogocalc.app`, so change them all if the domain changes. Cloudflare
+  may add its own rules to `robots.txt`.
+- `public/og.png` is the image shown when the link is shared: a 1200×630
+  screenshot of a reply, blurred towards the bottom. If you replace it, keep that
+  size, strip its metadata and update `og:image:alt` in `index.html`.
 - The red rings in the setup carousel are drawn on top of `media/s1.jpg`–`s5.jpg`.
   Each ring's position is set by `--x`, `--y`, `--w` and `--h` on its `.tap`
   element in `index.html`, as percentages of the 420×912 screenshot. If you replace

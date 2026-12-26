@@ -5,6 +5,7 @@ RUN npm ci
 COPY index.html vite.config.js ./
 COPY src ./src
 COPY media ./media
+COPY public ./public
 RUN npm run build
 
 # Unprivileged nginx: runs as a normal user and listens on 8080.
