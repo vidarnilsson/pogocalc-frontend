@@ -101,7 +101,10 @@ section[id] { scroll-margin-top: 5rem; }
 /* Reply example: only the top of the phone, where the notification is, fading
    out below it. The image keeps the whole screen. */
 .reply-crop {
-  aspect-ratio: 334 / 390;
+  /* A fixed height rather than aspect-ratio: in the carousel, Safari seems to size this box from the whole
+     phone inside it, leaving a gap below. */
+  height: 390px;
+  flex: none;
   overflow: hidden;
   -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent);
   mask-image: linear-gradient(to bottom, #000 72%, transparent);

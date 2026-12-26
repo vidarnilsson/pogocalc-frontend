@@ -141,14 +141,41 @@
 
   <section id="reply" class="reveal mx-auto max-w-3xl px-4 pt-12">
     <h2 class="mb-6 text-2xl font-extrabold sm:text-3xl">Reading the reply</h2>
-    <div class="flex justify-center">
-      <div class="reply-crop w-[334px] max-w-full">
-      <div class="mockup-phone phone-lg w-full">
-        <div class="mockup-phone-display bg-black">
-          <img class="h-full w-full object-cover" src="media/reply.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A Pogocalc reply on an iPhone showing the Great League section with Charmeleon ranked #143 and Charizard ranked #228, each with its IVs, percentage, CP and level">
+    <div class="relative mx-auto w-full max-w-sm">
+      <div id="rcr" class="carousel carousel-center w-full" tabindex="0" aria-label="Reply screenshots">
+        <div class="carousel-item w-full flex-col items-center">
+          <div class="reply-crop w-[334px] max-w-full">
+            <div class="mockup-phone phone-lg w-full"><div class="mockup-phone-display bg-black"><img class="h-full w-full object-cover" src="media/reply.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A Pogocalc reply on an iPhone showing the Great League section with Charmeleon ranked #143 and Charizard ranked #228, each with its IVs, percentage, CP and level"></div></div>
+          </div>
+          <div class="mt-4 text-center font-bold">IV ranks</div>
+          <div class="mt-0.5 px-2 text-center text-sm text-base-content/70">The reply you get after every screenshot.</div>
+        </div>
+        <div class="carousel-item w-full flex-col items-center">
+          <div class="reply-crop w-[334px] max-w-full">
+            <div class="mockup-phone phone-lg w-full"><div class="mockup-phone-display bg-black"><img class="h-full w-full object-cover" src="media/r1.webp" width="660" height="1434" loading="lazy" decoding="async" alt="The Shortcut asking “Check something else?” with the choices Evolve &amp; Power Up and Purified Ranks"></div></div>
+          </div>
+          <div class="mt-4 text-center font-bold">Check something else?</div>
+          <div class="mt-0.5 px-2 text-center text-sm text-base-content/70">Afterwards you can pick an extra for the same Pokémon.</div>
+        </div>
+        <div class="carousel-item w-full flex-col items-center">
+          <div class="reply-crop w-[334px] max-w-full">
+            <div class="mockup-phone phone-lg w-full"><div class="mockup-phone-display bg-black"><img class="h-full w-full object-cover" src="media/r2.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A Pogocalc reply showing the stardust and candy needed to evolve Charmeleon and power it up to Great League level"></div></div>
+          </div>
+          <div class="mt-4 text-center font-bold">Evolve &amp; Power Up</div>
+          <div class="mt-0.5 px-2 text-center text-sm text-base-content/70">What it costs in stardust and candy, for each league.</div>
+        </div>
+        <div class="carousel-item w-full flex-col items-center">
+          <div class="reply-crop w-[334px] max-w-full">
+            <div class="mockup-phone phone-lg w-full"><div class="mockup-phone-display bg-black"><img class="h-full w-full object-cover" src="media/r3.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A Pogocalc reply showing Charmeleon and Charizard ranked for a purified Pokémon, with IVs raised by 2"></div></div>
+          </div>
+          <div class="mt-4 text-center font-bold">Purified Ranks</div>
+          <div class="mt-0.5 px-2 text-center text-sm text-base-content/70">The ranks the Pokémon would have after you purify it.</div>
         </div>
       </div>
-      </div>
+      <button id="rprev" type="button" class="btn btn-circle absolute left-0 top-[170px]" aria-label="Previous screenshot">‹</button>
+      <button id="rnext" type="button" class="btn btn-circle absolute right-0 top-[170px]" aria-label="Next screenshot">›</button>
+      <div id="rdots" class="mt-4 flex justify-center gap-2"></div>
+      <p id="rcount" class="mt-3 text-center text-sm text-base-content/70 tabular-nums" aria-live="polite">1 / 4</p>
     </div>
     <div class="mt-8 space-y-3 text-sm text-base-content/70">
       <p>The reply is a small page with one section for each league: <b class="text-base-content">Great (1500 CP)</b>, <b class="text-base-content">Ultra (2500 CP)</b> and <b class="text-base-content">Master (no limit)</b>. Scroll down to see them all. A league only lists the Pokémon that are strong enough for it, and that includes evolutions, so a Charmeleon also shows its evolution, Charizard. If nothing fits, the section says “No relevant Pokémon for this league”.</p>
@@ -168,6 +195,22 @@
       <li class="list-row"><div><b>XL 30 · 🔥 36:</b> shown when that level is above 40. It is the XL candy needed to power it up from level 40 to that level: first for a regular Pokémon, then for a shadow Pokémon, which costs more. We don’t know which one you have, so we show both.</div></li>
       <li class="list-row"><div><b>›:</b> tap the arrow to open that Pokémon on PvPoke, with its full ranking for the league.</div></li>
     </ul>
+    <div class="mt-8 space-y-3 text-sm text-base-content/70">
+      <p>After the ranks, the Shortcut asks <b class="text-base-content">Check something else?</b> and offers two extras for the same Pokémon. You can skip them if you only want the ranks.</p>
+      <p><b class="text-base-content">Purified Ranks</b> shows the ranks the Pokémon would have after you purify it. Purifying adds 2 to each IV, up to 15, so the reply is the same as the one above, with those IVs in the rows. A purified Pokémon is no longer a shadow, so only the regular XL candy is shown.</p>
+      <p><b class="text-base-content">Evolve &amp; Power Up</b> asks for the Pokémon’s CP, finds its level from that, and shows what it costs to get it ready for each league: evolve it, if it can, and power it up to the highest level that stays under the league’s CP cap. In Master League that is level 51. Each Pokémon is a card:</p>
+    </div>
+    <ul class="list mt-3 rounded-box border border-base-300 bg-base-200 text-sm">
+      <li class="list-row"><div><b>CP 1491 · Lv 38.5:</b> where it ends up, and below it how its level and CP change on the way.</div></li>
+      <li class="list-row"><div><b>Evolve:</b> the candy to evolve it, all the way from the Pokémon you have. This row is only there if it has to evolve.</div></li>
+      <li class="list-row"><div><b>Stardust and Candy:</b> what the power-ups cost.</div></li>
+      <li class="list-row"><div><b>XL candy:</b> shown from level 40 and up, and counted apart from the regular candy.</div></li>
+      <li class="list-row"><div><b>Candy in total:</b> the evolve candy plus the regular candy, when there is both.</div></li>
+    </ul>
+    <div class="mt-3 space-y-3 text-sm text-base-content/70">
+      <p>A yellow line instead of costs means it can’t be used in that league: it is already over the CP cap, or it would be after evolving. Some evolutions are made with something other than candy, or can’t be made yet, and the card says so. If the CP doesn’t match the IVs in the screenshot, you’ll be asked to check the CP you typed.</p>
+      <p>The costs are for a regular Pokémon. Shadow, purified and lucky Pokémon pay differently.</p>
+    </div>
   </section>
 
   <section id="faq" class="reveal mx-auto max-w-3xl px-4 pt-12 pb-16">

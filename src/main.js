@@ -40,18 +40,21 @@ if (bar && heroCta && "IntersectionObserver" in window) {
   }).observe(heroCta);
 }
 
-(function(){
-  var cr=document.getElementById('cr'),n=cr.children.length,dots=document.getElementById('dots'),prev=document.getElementById('prev'),next=document.getElementById('next'),count=document.getElementById('count'),d=[],i,touch=matchMedia('(hover: none)').matches,hint=true,seen=false;
+// A carousel of slides with arrows, dots and a counter, given the ids of its parts
+function carousel(ids,noun){
+  var cr=document.getElementById(ids[0]),n=cr.children.length,prev=document.getElementById(ids[1]),next=document.getElementById(ids[2]),dots=document.getElementById(ids[3]),count=document.getElementById(ids[4]),d=[],i,touch=matchMedia('(hover: none)').matches,hint=true,seen=false;
   function cur(){return Math.round(cr.scrollLeft/cr.clientWidth)}
   function go(k){k=Math.max(0,Math.min(n-1,k));cr.scrollTo({left:k*cr.clientWidth,behavior:'smooth'})}
   function sync(){var c=cur();if(c>0)hint=false;d.forEach(function(b,k){b.style.opacity=k===c?'1':'.3'});prev.disabled=c===0;
   for(i=0;i<n;i++)cr.children[i].classList.toggle('is-active',seen&&i===c);next.disabled=c===n-1;
-  count.textContent=(c+1)+' / '+n+(hint?(touch?' · Swipe for the next step':' · Use the arrows for the next step'):'')}
-  for(i=0;i<n;i++){(function(k){var b=document.createElement('button');b.type='button';b.className='size-2 rounded-full bg-base-content';b.setAttribute('aria-label','Step '+(k+1));b.onclick=function(){go(k)};dots.appendChild(b);d.push(b)})(i)}
+  count.textContent=(c+1)+' / '+n+(hint?(touch?' · Swipe for the next '+noun:' · Use the arrows for the next '+noun):'')}
+  for(i=0;i<n;i++){(function(k){var b=document.createElement('button');b.type='button';b.className='size-2 rounded-full bg-base-content';b.setAttribute('aria-label',noun[0].toUpperCase()+noun.slice(1)+' '+(k+1));b.onclick=function(){go(k)};dots.appendChild(b);d.push(b)})(i)}
   prev.onclick=function(){hint=false;go(cur()-1)};next.onclick=function(){hint=false;go(cur()+1)};
   cr.addEventListener('scroll',sync,{passive:true});
   cr.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1)}else if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1)}});
   // Mark the shown slide active (its tap ring pulses) only once the carousel is on screen
   new IntersectionObserver(function(e,o){if(e[0].isIntersecting){seen=true;o.disconnect();sync()}},{threshold:0.6}).observe(cr);
   sync();
-})();
+}
+carousel(['cr','prev','next','dots','count'],'step');
+carousel(['rcr','rprev','rnext','rdots','rcount'],'screenshot');
