@@ -3,7 +3,7 @@
 import QRCode from "qrcode";
 import { writeFile } from "node:fs/promises";
 
-const url = "https://www.icloud.com/shortcuts/8c066d72f1ff49f39fcb05c713ca2f9c";
+const url = "https://www.icloud.com/shortcuts/0786e7615457484185851dbcd11ca240";
 const svg = await QRCode.toString(url, {
   type: "svg",
   margin: 0,
