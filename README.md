@@ -58,7 +58,10 @@ To update after a change: `docker compose up -d --build`. To try the site withou
 the tunnel: `TUNNEL_TOKEN=x docker compose up -d web`.
 
 nginx sets a strict Content-Security-Policy (`security-headers.conf`). If you add
-a script, font or image from another site, allow that host there.
+a script, font or image from another site, allow that host there. It already allows
+Cloudflare Web Analytics (`static.cloudflareinsights.com` for the script,
+`cloudflareinsights.com` for the report); Cloudflare adds the script to the page, it isn't in
+`index.html`.
 
 ## Notes
 
